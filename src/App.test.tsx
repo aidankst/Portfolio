@@ -44,6 +44,32 @@ describe('portfolio', () => {
     ).toHaveAttribute('href', 'https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6442903')
   })
 
+  it('renders the Capgemini experience as a current role', () => {
+    render(<App />)
+
+    const experienceSection = screen.getByRole('heading', {
+      name: 'Turning insight into meaningful transformation.',
+    }).closest('section') as HTMLElement
+
+    expect(experienceSection).not.toBeNull()
+    expect(within(experienceSection).getByRole('heading', { name: 'Business Transformation Analyst' })).toBeInTheDocument()
+    expect(within(experienceSection).getByText('Capgemini')).toBeInTheDocument()
+    expect(within(experienceSection).getByText('September 2026 — Present')).toBeInTheDocument()
+  })
+
+  it('renders the completed AGH machine-learning research period', () => {
+    render(<App />)
+
+    const experienceSection = screen.getByRole('heading', {
+      name: 'Turning insight into meaningful transformation.',
+    }).closest('section') as HTMLElement
+
+    expect(experienceSection).not.toBeNull()
+    expect(within(experienceSection).getByRole('heading', { name: 'Machine Learning Research' })).toBeInTheDocument()
+    expect(within(experienceSection).getByText('AGH University of Science and Technology')).toBeInTheDocument()
+    expect(within(experienceSection).getByText('June 2024 — July 2026')).toBeInTheDocument()
+  })
+
   it('opens and closes the mobile navigation accessibly', async () => {
     const user = userEvent.setup()
     render(<App />)

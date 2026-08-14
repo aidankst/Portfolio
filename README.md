@@ -58,9 +58,15 @@ Developed a quality-verification framework for benchmarking the temporal precisi
 
 ## Experience
 
+### Business Transformation Analyst · Capgemini
+
+**Full-time** · September 2026–Present · Poland
+
+Supporting business transformation through process analysis, stakeholder collaboration, and data-informed recommendations.
+
 ### Machine Learning Research · AGH University of Science and Technology
 
-**Research Intern** · June 2024–Present · Kraków, Poland
+**Research Intern** · June 2024–July 2026 · Kraków, Poland
 
 Researching perception for autonomous systems, focusing on DVS and RGB data, synthetic datasets, and automated quality-assessment pipelines.
 

@@ -9,8 +9,8 @@ export function ExperienceSection() {
         <SectionHeading
           index="02"
           eyebrow="Experience"
-          title="Research rigor, grounded in real data."
-          description="A path from operational analysis to machine-learning research—always centered on clearer decisions and more reliable systems."
+          title="Turning insight into meaningful transformation."
+          description="Experience spanning business transformation, operational analysis, and machine-learning research—always centered on clearer decisions and more reliable systems."
         />
 
         <ol className="timeline">

@@ -143,9 +143,19 @@ export const research: ResearchItem[] = [
 
 export const experience: ExperienceItem[] = [
   {
+    role: 'Business Transformation Analyst',
+    organization: 'Capgemini',
+    period: 'September 2026 — Present',
+    location: 'Poland',
+    type: 'Full-time',
+    summary:
+      'Supporting business transformation through process analysis, stakeholder collaboration, and data-informed recommendations.',
+    skills: ['Business Transformation', 'Business Analysis', 'Process Improvement', 'Stakeholder Collaboration'],
+  },
+  {
     role: 'Machine Learning Research',
     organization: 'AGH University of Science and Technology',
-    period: 'June 2024 — Present',
+    period: 'June 2024 — July 2026',
     location: 'Kraków, Poland',
     type: 'Intern',
     summary:
