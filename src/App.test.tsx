@@ -4,22 +4,50 @@ import { describe, expect, it } from 'vitest'
 import App from './App'
 
 describe('portfolio', () => {
-  it('renders the research positioning and core navigation', () => {
+  it('renders the dual-track positioning and prioritized navigation', () => {
     render(<App />)
 
     expect(
       screen.getByRole('heading', {
-        name: /building perception systems that see faster/i,
+        name: /connecting business transformation with intelligent systems built for practical impact/i,
       }),
+    ).toBeInTheDocument()
+    expect(
+      screen.getByText('Strategy & Transformation Associate Consultant · Software Developer & ML Engineer'),
     ).toBeInTheDocument()
 
     const navigation = screen.getByRole('navigation', { name: 'Primary navigation' })
-    for (const label of ['Research', 'Experience', 'Projects', 'Expertise', 'Credentials', 'Connect']) {
-      expect(within(navigation).getByRole('link', { name: label })).toBeInTheDocument()
-    }
+    expect(
+      within(navigation).getAllByRole('link').map((link) => link.textContent?.trim()),
+    ).toEqual([
+      'Experience',
+      'Projects',
+      'Research & Publications',
+      'Expertise',
+      'Credentials',
+      'Connect',
+    ])
 
     const homeLink = screen.getByRole('link', { name: /kaung sithu, back to top/i })
     expect(homeLink.querySelector('img')?.getAttribute('src')).toMatch(/\/favicon\.svg$/)
+  })
+
+  it('presents experience before projects and research', () => {
+    render(<App />)
+
+    const experienceSection = document.querySelector('#experience')
+    const projectsSection = document.querySelector('#projects')
+    const researchSection = document.querySelector('#research')
+
+    expect(experienceSection).not.toBeNull()
+    expect(projectsSection).not.toBeNull()
+    expect(researchSection).not.toBeNull()
+    expect(
+      experienceSection!.compareDocumentPosition(projectsSection!) & Node.DOCUMENT_POSITION_FOLLOWING,
+    ).toBeTruthy()
+    expect(
+      projectsSection!.compareDocumentPosition(researchSection!) & Node.DOCUMENT_POSITION_FOLLOWING,
+    ).toBeTruthy()
   })
 
   it('renders the complete five-publication record', () => {
@@ -48,11 +76,11 @@ describe('portfolio', () => {
     render(<App />)
 
     const experienceSection = screen.getByRole('heading', {
-      name: 'Turning insight into meaningful transformation.',
+      name: 'Working across transformation and technology.',
     }).closest('section') as HTMLElement
 
     expect(experienceSection).not.toBeNull()
-    expect(within(experienceSection).getByRole('heading', { name: 'Business Transformation Analyst' })).toBeInTheDocument()
+    expect(within(experienceSection).getByRole('heading', { name: 'Strategy & Transformation Associate Consultant' })).toBeInTheDocument()
     expect(within(experienceSection).getByText('Capgemini')).toBeInTheDocument()
     expect(within(experienceSection).getByText('September 2026 — Present')).toBeInTheDocument()
   })
@@ -61,7 +89,7 @@ describe('portfolio', () => {
     render(<App />)
 
     const experienceSection = screen.getByRole('heading', {
-      name: 'Turning insight into meaningful transformation.',
+      name: 'Working across transformation and technology.',
     }).closest('section') as HTMLElement
 
     expect(experienceSection).not.toBeNull()
@@ -80,7 +108,7 @@ describe('portfolio', () => {
     await user.click(menuButton)
     expect(screen.getByRole('button', { name: 'Close navigation' })).toHaveAttribute('aria-expanded', 'true')
 
-    await user.click(screen.getByRole('link', { name: 'Research' }))
+    await user.click(screen.getByRole('link', { name: 'Research & Publications' }))
     expect(screen.getByRole('button', { name: 'Open navigation' })).toHaveAttribute('aria-expanded', 'false')
   })
 
@@ -115,18 +143,22 @@ describe('portfolio', () => {
     const user = userEvent.setup()
     render(<App />)
 
-    const programmingGroup = screen.getByText('Programming & Technical').closest('details')
-    const dataAnalysisSummary = screen.getByText('Data Analysis & Visualization').closest('summary')
-    const dataAnalysisGroup = dataAnalysisSummary?.closest('details')
+    const collaborationHeading = screen
+      .getAllByText('Collaboration')
+      .find((element) => element.closest('summary'))
+    const collaborationGroup = collaborationHeading?.closest('details')
+    const softwareDevelopmentSummary = screen.getByText('Software Development & IT').closest('summary')
+    const softwareDevelopmentGroup = softwareDevelopmentSummary?.closest('details')
 
-    expect(programmingGroup).toHaveAttribute('open')
-    expect(dataAnalysisSummary).not.toBeNull()
-    expect(dataAnalysisGroup).not.toHaveAttribute('open')
+    expect(collaborationHeading).toBeDefined()
+    expect(collaborationGroup).toHaveAttribute('open')
+    expect(softwareDevelopmentSummary).not.toBeNull()
+    expect(softwareDevelopmentGroup).not.toHaveAttribute('open')
 
-    await user.click(dataAnalysisSummary!)
+    await user.click(softwareDevelopmentSummary!)
 
-    expect(programmingGroup).not.toHaveAttribute('open')
-    expect(dataAnalysisGroup).toHaveAttribute('open')
+    expect(collaborationGroup).not.toHaveAttribute('open')
+    expect(softwareDevelopmentGroup).toHaveAttribute('open')
   })
 
   it('uses safe external attributes for public profiles', () => {
@@ -139,5 +171,18 @@ describe('portfolio', () => {
       expect(link).toHaveAttribute('target', '_blank')
       expect(link).toHaveAttribute('rel', 'noreferrer')
     }
+  })
+
+  it('carries the dual-track positioning through the final call to action', () => {
+    render(<App />)
+
+    const footer = screen.getByRole('contentinfo')
+
+    expect(within(footer).getByText('Open to business and technology opportunities')).toBeInTheDocument()
+    expect(
+      within(footer).getByRole('heading', {
+        name: 'Let’s turn complex challenges into practical progress.',
+      }),
+    ).toBeInTheDocument()
   })
 })

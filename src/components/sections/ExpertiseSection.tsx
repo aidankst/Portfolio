@@ -11,9 +11,9 @@ export function ExpertiseSection() {
       <div className="container">
         <SectionHeading
           index="04"
-          eyebrow="Education & expertise"
-          title="A technical foundation built for applied research."
-          description="Computer science fundamentals, practical analysis, and the research methods needed to evaluate intelligent systems."
+          eyebrow="Expertise & education"
+          title="Capabilities across business and engineering."
+          description="A computer-science foundation strengthened by business analysis, process improvement, software development, machine learning, and research."
         />
 
         <div className="expertise-layout">

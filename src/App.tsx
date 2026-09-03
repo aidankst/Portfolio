@@ -14,9 +14,9 @@ export default function App() {
       <SiteHeader />
       <main id="main-content">
         <HeroSection />
-        <ResearchSection />
         <ExperienceSection />
         <ProjectsSection />
+        <ResearchSection />
         <ExpertiseSection />
         <CredentialsSection />
       </main>

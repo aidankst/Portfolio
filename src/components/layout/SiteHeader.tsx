@@ -2,9 +2,9 @@ import { useEffect, useState } from 'react'
 import { MenuIcon } from '../icons/MenuIcon'
 
 const navItems = [
-  { label: 'Research', href: '#research' },
   { label: 'Experience', href: '#experience' },
   { label: 'Projects', href: '#projects' },
+  { label: 'Research & Publications', href: '#research' },
   { label: 'Expertise', href: '#expertise' },
   { label: 'Credentials', href: '#credentials' },
 ]

@@ -9,8 +9,8 @@ export function Footer() {
     <footer id="connect" className="footer">
       <div className="container footer__grid">
         <div className="footer__intro">
-          <p className="eyebrow">Open to research and collaboration</p>
-          <h2>Let&apos;s make intelligent systems more reliable.</h2>
+          <p className="eyebrow">Open to business and technology opportunities</p>
+          <h2>Let’s turn complex challenges into practical progress.</h2>
         </div>
         <div className="footer__links">
           <ExternalLink href={profile.linkedin}>

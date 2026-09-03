@@ -14,10 +14,10 @@ export function ProjectsSection() {
     <section id="projects" className="section projects">
       <div className="container">
         <SectionHeading
-          index="03"
-          eyebrow="Selected systems"
-          title="Research thinking, engineered into useful tools."
-          description="Projects across event-based perception, databases, and workflow applications—designed around concrete operational needs."
+          index="02"
+          eyebrow="Selected projects"
+          title="Software and machine learning, built for real needs."
+          description="Hands-on engineering across machine learning, databases, and workflow applications—turning technical ideas into useful, dependable systems."
         />
 
         <div id="project-grid" className="project-grid">

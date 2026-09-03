@@ -7,10 +7,10 @@ export function ExperienceSection() {
     <section id="experience" className="section experience">
       <div className="container">
         <SectionHeading
-          index="02"
+          index="01"
           eyebrow="Experience"
-          title="Turning insight into meaningful transformation."
-          description="Experience spanning business transformation, operational analysis, and machine-learning research—always centered on clearer decisions and more reliable systems."
+          title="Working across transformation and technology."
+          description="Experience spanning business transformation, software and machine-learning research, and operational analysis—connected by practical problem-solving, clearer decisions, and reliable delivery."
         />
 
         <ol className="timeline">

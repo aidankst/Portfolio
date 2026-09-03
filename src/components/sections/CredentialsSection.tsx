@@ -24,8 +24,8 @@ export function CredentialsSection() {
         <SectionHeading
           index="05"
           eyebrow="Continued learning"
-          title="Credentials that extend the research toolkit."
-          description="Focused training across analytics, machine learning, software engineering, visualization, and cybersecurity."
+          title="Credentials supporting both sides of the work."
+          description="Focused training across analytics, software engineering, visualization, machine learning, and cybersecurity."
         />
 
         <div id="credential-grid" className="credential-grid">

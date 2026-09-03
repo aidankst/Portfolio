@@ -90,21 +90,21 @@ export interface Education {
 
 export const profile: Profile = {
   name: 'Kaung Sithu',
-  role: 'Machine Learning Researcher',
-  eyebrow: 'Computer vision · Event-based sensing · Data reliability',
-  headline: 'Building perception systems that see faster—and data pipelines we can trust.',
+  role: 'Strategy & Transformation Associate Consultant · Software Developer & ML Engineer',
+  eyebrow: 'Business transformation · Software engineering · Machine learning',
+  headline: 'Connecting business transformation with intelligent systems built for practical impact.',
   introduction:
-    'I work at the intersection of machine learning, autonomous systems, and data quality. My research compares event-based and conventional vision while turning complex datasets into dependable evidence.',
+    'I work across two professional tracks: supporting process improvement and stakeholder-led change in business transformation, while building software, machine-learning systems, and reliable technical solutions.',
   location: 'Kraków, Poland',
   github: 'https://github.com/aidankst/',
   linkedin: 'https://www.linkedin.com/in/aidankst/',
 }
 
 export const metrics: Metric[] = [
-  { value: '05', label: 'Publications', note: 'Research outputs since 2025' },
-  { value: '05', label: 'Projects', note: 'Research and engineering' },
-  { value: '4.5/5', label: 'GPA', note: 'B.Sc. Computer Science' },
-  { value: '5.0/5', label: 'Dissertation', note: 'Final thesis grade' },
+  { value: '05', label: 'Roles', note: 'Across business and technology' },
+  { value: '05', label: 'Projects', note: 'Software and ML engineering' },
+  { value: '05', label: 'Publications', note: 'Applied ML research' },
+  { value: 'B.Sc.', label: 'Computer Science', note: 'AGH University' },
 ]
 
 export const research: ResearchItem[] = [
@@ -143,7 +143,7 @@ export const research: ResearchItem[] = [
 
 export const experience: ExperienceItem[] = [
   {
-    role: 'Business Transformation Analyst',
+    role: 'Strategy & Transformation Associate Consultant',
     organization: 'Capgemini',
     period: 'September 2026 — Present',
     location: 'Poland',
@@ -388,6 +388,28 @@ export const credentials: CredentialItem[] = [
 
 export const skillGroups: SkillGroup[] = [
   {
+    title: 'Collaboration',
+    skills: [
+      { name: 'Problem Solving', proficiency: 95, detail: 'Analytical thinking' },
+      { name: 'Decision Making', proficiency: 90, detail: 'Data-driven decisions' },
+      { name: 'Collaboration', proficiency: 90, detail: 'Team leadership' },
+      { name: 'Time Management', proficiency: 85, detail: 'Project delivery' },
+      { name: 'Adaptability', proficiency: 90, detail: 'Learning agility' },
+      { name: 'Communication', proficiency: 85, detail: 'Technical documentation' },
+    ],
+  },
+  {
+    title: 'Software Development & IT',
+    skills: [
+      { name: 'Web Development', proficiency: 85, detail: 'Full-stack applications' },
+      { name: 'Database Design', proficiency: 90, detail: 'Schema design, optimization' },
+      { name: 'Data Modeling', proficiency: 85, detail: 'Conceptual and logical models' },
+      { name: 'Automation', proficiency: 80, detail: 'Workflow optimization' },
+      { name: 'Jupyter Notebook', proficiency: 90, detail: 'Interactive development' },
+      { name: 'Jira & Confluence', proficiency: 75, detail: 'Project management' },
+    ],
+  },
+  {
     title: 'Programming & Technical',
     skills: [
       { name: 'Python', proficiency: 95, detail: 'NumPy, Pandas, TensorFlow, Scikit-learn' },
@@ -410,17 +432,6 @@ export const skillGroups: SkillGroup[] = [
     ],
   },
   {
-    title: 'Software Development & IT',
-    skills: [
-      { name: 'Web Development', proficiency: 85, detail: 'Full-stack applications' },
-      { name: 'Database Design', proficiency: 90, detail: 'Schema design, optimization' },
-      { name: 'Data Modeling', proficiency: 85, detail: 'Conceptual and logical models' },
-      { name: 'Automation', proficiency: 80, detail: 'Workflow optimization' },
-      { name: 'Jupyter Notebook', proficiency: 90, detail: 'Interactive development' },
-      { name: 'Jira & Confluence', proficiency: 75, detail: 'Project management' },
-    ],
-  },
-  {
     title: 'Research Problem-Solving',
     skills: [
       { name: 'System Optimization', proficiency: 85, detail: 'Performance improvement' },
@@ -429,17 +440,6 @@ export const skillGroups: SkillGroup[] = [
       { name: 'Taxonomy Management', proficiency: 90, detail: 'Hierarchical data systems' },
       { name: 'Workflow Automation', proficiency: 85, detail: 'Process optimization' },
       { name: 'Quality Assessment', proficiency: 95, detail: 'Dataset validation and metrics' },
-    ],
-  },
-  {
-    title: 'Collaboration',
-    skills: [
-      { name: 'Problem Solving', proficiency: 95, detail: 'Analytical thinking' },
-      { name: 'Decision Making', proficiency: 90, detail: 'Data-driven decisions' },
-      { name: 'Collaboration', proficiency: 90, detail: 'Team leadership' },
-      { name: 'Time Management', proficiency: 85, detail: 'Project delivery' },
-      { name: 'Adaptability', proficiency: 90, detail: 'Learning agility' },
-      { name: 'Communication', proficiency: 85, detail: 'Technical documentation' },
     ],
   },
   {

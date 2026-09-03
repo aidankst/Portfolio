@@ -1,28 +1,73 @@
 # Kaung Sithu
 
-### Machine Learning Researcher · Computer Vision · Data Reliability
+### Strategy & Transformation Associate Consultant · Software Developer & ML Engineer
 
 Kraków, Poland · [Portfolio](https://aidankst.github.io/Portfolio/) · [LinkedIn](https://www.linkedin.com/in/aidankst/) · [GitHub](https://github.com/aidankst/)
 
-I am a machine learning researcher working at the intersection of computer vision, autonomous systems, and data quality. My work focuses on comparing event-based and conventional vision, building reliable datasets, and turning complex data into evidence that supports better technical and business decisions.
+I work across two professional tracks: supporting process improvement and stakeholder-led change in business transformation, while building software, machine-learning systems, and reliable technical solutions.
 
 ## At a glance
 
-- Machine Learning Research Intern at AGH University of Science and Technology, researching DVS and RGB perception, synthetic datasets, and automated quality assessment
-- Former Data Analyst with experience in predictive analysis, supply-chain data, dashboards, and operational reporting
+- Strategy & Transformation Associate Consultant at Capgemini, supporting process analysis, stakeholder collaboration, and data-informed recommendations
+- Software developer and machine-learning engineer with hands-on work across web applications, databases, automation, computer vision, and applied ML systems
 - Co-author of five research outputs since 2025 covering autonomous-vehicle sensor resilience, event-based perception, multimodal sensor fusion, and synthetic-data quality
+- Former Data Analyst with experience in predictive analysis, supply-chain data, dashboards, and operational reporting
 - B.Sc. in Computer Science with a **4.5/5.0 GPA** and **5.0/5.0 dissertation grade**
 - Based in Kraków, Poland; fluent in English and a native Burmese speaker
 
-## Core expertise
+## Experience
 
-| Area | Tools and focus |
-| --- | --- |
-| Machine learning & vision | Computer vision, object detection, event cameras, TensorFlow, scikit-learn, low-latency perception |
-| Data analysis | Python, Pandas, NumPy, SQL, R, Excel, Tableau, Matplotlib, BigQuery |
-| Data reliability | Data cleaning, ETL, dataset validation, quality metrics, synthetic-data assessment |
-| Software & databases | Flask, PostgreSQL, Firebase, API design, database design, Git |
-| Research | Experimental design, autonomous systems, cyber-resilient sensing, technical documentation |
+### Strategy & Transformation Associate Consultant · Capgemini
+
+**Full-time** · September 2026–Present · Poland
+
+Supporting business transformation through process analysis, stakeholder collaboration, and data-informed recommendations.
+
+### Machine Learning Research · AGH University of Science and Technology
+
+**Research Intern** · June 2024–July 2026 · Kraków, Poland
+
+Researching perception for autonomous systems, focusing on DVS and RGB data, synthetic datasets, and automated quality-assessment pipelines.
+
+### Data Analyst · Haine Food Production Co., Ltd
+
+**Full-time** · December 2023–February 2025 · Yangon, Myanmar
+
+Used SQL and Python to turn operational and supply-chain data into predictive analysis, decision-ready dashboards, and clearer business reporting.
+
+### Data Analyst · Haine Food Production Co., Ltd
+
+**Intern** · June 2023–December 2023 · Yangon, Myanmar
+
+Cleaned, structured, and visualized inventory data to improve reporting consistency and support day-to-day operational decisions.
+
+### Admin Staff · Oriental Apex Company Limited
+
+**On-the-job training** · March 2021–July 2021 · Yangon, Myanmar
+
+Supported administrative workflows and customer communication while developing a disciplined approach to organization and delivery.
+
+## Selected projects
+
+### Low-Latency Object Detection in Autonomous Vehicles
+
+Evaluated synthetic event-camera and conventional RGB data using image, polarity, and temporal quality metrics for low-latency perception. Built with Python, computer-vision and machine-learning tooling, and v2e.
+
+### [Database Project](https://github.com/aidankst/DBProject)
+
+Built a PostgreSQL taxonomy manager with Python utilities for hierarchy traversal, node renaming, CSV import, and root discovery, improving query efficiency by 20%.
+
+### [Education Agency Management App](https://github.com/aidankst/Education_Agency_Management_App)
+
+Developed a Flask and PostgreSQL application for client management, invoicing, email notifications, and information tracking, reducing administrative workload by 30%.
+
+### [School Management System](https://github.com/aidankst/School_Management_Web_App)
+
+Built a Flask and PostgreSQL platform for student, course, and payment management, reducing administrative errors by 15% and improving the user experience by 20%.
+
+### [QR Code Attendance System](https://github.com/aidankst/qr_code_attendance_system)
+
+Collaborated on a secure attendance system using Python, Flask, Firebase, and SQL, with flexible cloud and web deployment options.
 
 ## Research and publications
 
@@ -56,53 +101,15 @@ Developed a quality-verification framework for benchmarking the temporal precisi
 
 *Available at SSRN 6442903 (2026)* · [View on SSRN](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6442903)
 
-## Experience
+## Core expertise
 
-### Business Transformation Analyst · Capgemini
-
-**Full-time** · September 2026–Present · Poland
-
-Supporting business transformation through process analysis, stakeholder collaboration, and data-informed recommendations.
-
-### Machine Learning Research · AGH University of Science and Technology
-
-**Research Intern** · June 2024–July 2026 · Kraków, Poland
-
-Researching perception for autonomous systems, focusing on DVS and RGB data, synthetic datasets, and automated quality-assessment pipelines.
-
-### Data Analyst · Haine Food Production Co., Ltd
-
-**Full-time** · December 2023–February 2025 · Yangon, Myanmar
-
-Used SQL and Python to turn operational and supply-chain data into predictive analysis, decision-ready dashboards, and clearer business reporting.
-
-### Data Analyst · Haine Food Production Co., Ltd
-
-**Intern** · June 2023–December 2023 · Yangon, Myanmar
-
-Cleaned, structured, and visualized inventory data to improve reporting consistency and support day-to-day operational decisions.
-
-## Selected projects
-
-### Low-Latency Object Detection in Autonomous Vehicles
-
-Evaluated synthetic event-camera and conventional RGB data using image, polarity, and temporal quality metrics for low-latency perception. Built with Python, computer-vision and machine-learning tooling, and v2e.
-
-### [Database Project](https://github.com/aidankst/DBProject)
-
-Built a PostgreSQL taxonomy manager with Python utilities for hierarchy traversal, node renaming, CSV import, and root discovery, improving query efficiency by 20%.
-
-### [Education Agency Management App](https://github.com/aidankst/Education_Agency_Management_App)
-
-Developed a Flask and PostgreSQL application for client management, invoicing, email notifications, and information tracking, reducing administrative workload by 30%.
-
-### [School Management System](https://github.com/aidankst/School_Management_Web_App)
-
-Built a Flask and PostgreSQL platform for student, course, and payment management, reducing administrative errors by 15% and improving the user experience by 20%.
-
-### [QR Code Attendance System](https://github.com/aidankst/qr_code_attendance_system)
-
-Collaborated on a secure attendance system using Python, Flask, Firebase, and SQL, with flexible cloud and web deployment options.
+| Area | Tools and focus |
+| --- | --- |
+| Business transformation | Process analysis, stakeholder collaboration, process improvement, data-informed recommendations |
+| Software & ML engineering | Python, Flask, TensorFlow, scikit-learn, PostgreSQL, Firebase, API and database design |
+| Applied machine learning | Computer vision, object detection, event cameras, low-latency perception, synthetic-data assessment |
+| Data reliability | Data cleaning, ETL, dataset validation, quality metrics, SQL, Pandas, NumPy |
+| Delivery & collaboration | Problem solving, decision making, communication, Jira, Confluence, Git |
 
 ## Education
 

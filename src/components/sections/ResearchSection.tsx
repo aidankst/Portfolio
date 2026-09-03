@@ -9,10 +9,10 @@ export function ResearchSection() {
     <section id="research" className="research section">
       <div className="container">
         <SectionHeading
-          index="01"
-          eyebrow="Selected research"
-          title="From sensing to evidence."
-          description="Research focused on the reliability, latency, and security of perception systems for autonomous environments."
+          index="03"
+          eyebrow="Research & publications"
+          title="Applied research grounded in evidence."
+          description="Research into reliable, low-latency, and secure machine-learning systems, with a focus on event-based perception and autonomous environments."
           light
         />
 
