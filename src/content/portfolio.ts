@@ -217,7 +217,6 @@ export const projects: ProjectItem[] = [
     summary:
       'Centralized client management, invoicing, email notifications, and information tracking in a Flask application, reducing administrative workload by 30%.',
     technologies: ['Python', 'Flask', 'PostgreSQL'],
-    href: 'https://github.com/aidankst/Education_Agency_Management_App',
   },
   {
     title: 'School Management System',
@@ -225,7 +224,6 @@ export const projects: ProjectItem[] = [
     summary:
       'Streamlined student, course, and payment management, reducing administrative errors by 15% and improving the user experience by 20%.',
     technologies: ['Flask', 'PostgreSQL', 'HTML5', 'CSS'],
-    href: 'https://github.com/aidankst/School_Management_Web_App',
   },
   {
     title: 'QR Code Attendance System',
@@ -297,7 +295,7 @@ export const credentials: CredentialItem[] = [
     issuer: 'Google',
     issued: 'April 2025',
     id: 'JS5MOS9SOV3D',
-    href: 'https://www.coursera.org/account/accomplishments/verify/JS5MOS9SOV3D',
+    href: 'https://www.coursera.org/account/accomplishments/professional-cert/JS5MOS9SOV3D',
     tags: ['Data Analysis', 'SQL', 'Spreadsheets'],
     featured: true,
   },
@@ -323,7 +321,7 @@ export const credentials: CredentialItem[] = [
     title: 'Introduction to Cyber Security',
     issuer: 'Cisco',
     issued: '16 February 2025',
-    id: 'Credly verified',
+    id: '4aa8a6c5-4846-489b-8ffa-890b1fb4dfd1',
     href: 'https://www.credly.com/badges/4aa8a6c5-4846-489b-8ffa-890b1fb4dfd1',
     tags: ['Cybersecurity', 'Network Vulnerabilities', 'Best Practices'],
     featured: true,
