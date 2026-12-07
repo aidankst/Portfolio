@@ -36,9 +36,9 @@ export function ProjectsSection() {
                   <ExternalLink href={project.href} className="project-card__link">
                     Explore the code <ArrowIcon />
                   </ExternalLink>
-                ) : (
+                ) : project.featured ? (
                   <span className="project-card__link project-card__link--muted">Dissertation research</span>
-                )}
+                ) : null}
               </div>
             </article>
           ))}
